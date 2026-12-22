@@ -1,1 +1,113 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300"><rect width="400" height="300" fill="#eef5ff"/><g fill="none" stroke="#0057b8" stroke-width="8" stroke-linecap="round"><rect x="145" y="70" width="110" height="160" rx="16"/><circle cx="200" cy="175" r="35"/><circle cx="200" cy="105" r="13"/></g><text x="200" y="272" text-anchor="middle" font-family="Arial" font-size="18" fill="#222">Портативная колонка Pocket Beat</text></svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#E8F6FF"/>
+      <stop offset="1" stop-color="#A9D9F5"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#526F89"/>
+      <stop offset=".5" stop-color="#29445E"/>
+      <stop offset="1" stop-color="#172D43"/>
+    </linearGradient>
+    <linearGradient id="fabric" x2="1" y2="1">
+      <stop stop-color="#7895AE"/>
+      <stop offset="1" stop-color="#304B65"/>
+    </linearGradient>
+    <radialGradient id="speaker">
+      <stop stop-color="#9CB8CE"/>
+      <stop offset=".55" stop-color="#496780"/>
+      <stop offset="1" stop-color="#20374E"/>
+    </radialGradient>
+    <filter id="shadow">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" rx="90" fill="url(#bg)"/>
+  <circle cx="410" cy="90" r="115" fill="#FFFFFF" opacity=".22"/>
+  <circle cx="75" cy="410" r="110" fill="#FFFFFF" opacity=".2"/>
+  <circle cx="256" cy="245" r="175" fill="#FFFFFF" opacity=".15"/>
+
+  <!-- Shadow -->
+  <ellipse cx="258" cy="424" rx="155" ry="25"
+           fill="#397A9C" opacity=".25" filter="url(#shadow)"/>
+
+  <!-- Speaker handle -->
+  <path d="M170 145 Q170 105 210 105 H302 Q342 105 342 145"
+        fill="none" stroke="#304B65" stroke-width="19"
+        stroke-linecap="round"/>
+  <path d="M181 145 Q181 118 211 118 H301 Q331 118 331 145"
+        fill="none" stroke="#8DAFC7" stroke-width="5"
+        stroke-linecap="round"/>
+
+  <!-- Main speaker body -->
+  <rect x="105" y="137" width="302" height="277" rx="65"
+        fill="url(#body)" stroke="#FFFFFF" stroke-width="7"/>
+
+  <!-- Front fabric grille -->
+  <rect x="124" y="156" width="264" height="239" rx="49"
+        fill="url(#fabric)"/>
+
+  <!-- Fabric texture -->
+  <g stroke="#B5CDDF" stroke-width="1.5" opacity=".25">
+    <path d="M145 170 V380 M158 170 V380 M171 170 V380
+             M184 170 V380 M197 170 V380 M210 170 V380
+             M223 170 V380 M236 170 V380 M249 170 V380
+             M262 170 V380 M275 170 V380 M288 170 V380
+             M301 170 V380 M314 170 V380 M327 170 V380
+             M340 170 V380 M353 170 V380 M366 170 V380"/>
+    <path d="M135 185 H377 M135 198 H377 M135 211 H377
+             M135 224 H377 M135 237 H377 M135 250 H377
+             M135 263 H377 M135 276 H377 M135 289 H377
+             M135 302 H377 M135 315 H377 M135 328 H377
+             M135 341 H377 M135 354 H377 M135 367 H377"/>
+  </g>
+
+  <!-- Left speaker -->
+  <circle cx="194" cy="273" r="65"
+          fill="#20384F" stroke="#9CB6CA" stroke-width="5"/>
+  <circle cx="194" cy="273" r="53" fill="url(#speaker)"/>
+  <circle cx="194" cy="273" r="34"
+          fill="#314F69" stroke="#A8C2D7" stroke-width="3"/>
+  <circle cx="194" cy="273" r="16" fill="#172D43"/>
+  <circle cx="184" cy="262" r="7" fill="#FFFFFF" opacity=".25"/>
+
+  <!-- Right speaker -->
+  <circle cx="319" cy="273" r="65"
+          fill="#20384F" stroke="#9CB6CA" stroke-width="5"/>
+  <circle cx="319" cy="273" r="53" fill="url(#speaker)"/>
+  <circle cx="319" cy="273" r="34"
+          fill="#314F69" stroke="#A8C2D7" stroke-width="3"/>
+  <circle cx="319" cy="273" r="16" fill="#172D43"/>
+  <circle cx="309" cy="262" r="7" fill="#FFFFFF" opacity=".25"/>
+
+  <!-- Top control buttons -->
+  <rect x="193" y="147" width="126" height="24" rx="12"
+        fill="#20384F"/>
+  <circle cx="220" cy="159" r="5" fill="#A9D9F5"/>
+  <circle cx="256" cy="159" r="5" fill="#A9D9F5"/>
+  <circle cx="292" cy="159" r="5" fill="#A9D9F5"/>
+
+  <!-- Side details -->
+  <path d="M108 205 Q96 270 108 345"
+        stroke="#B7D7EC" stroke-width="5"
+        stroke-linecap="round" fill="none" opacity=".5"/>
+  <path d="M404 205 Q416 270 404 345"
+        stroke="#152B40" stroke-width="5"
+        stroke-linecap="round" fill="none" opacity=".6"/>
+
+  <!-- Bottom feet -->
+  <rect x="145" y="402" width="55" height="12" rx="6" fill="#20384F"/>
+  <rect x="312" y="402" width="55" height="12" rx="6" fill="#20384F"/>
+
+  <!-- Decorative sparkles -->
+  <path d="M78 117 L85 133 L101 140 L85 147 L78 163
+           L71 147 L55 140 L71 133Z" fill="#FFFFFF"/>
+  <path d="M426 150 L432 163 L445 169 L432 175
+           L426 188 L420 175 L407 169 L420 163Z"
+        fill="#FFFFFF"/>
+  <circle cx="83" cy="302" r="5" fill="#FFFFFF" opacity=".8"/>
+  <circle cx="431" cy="365" r="6" fill="#FFFFFF" opacity=".8"/>
+</svg>
