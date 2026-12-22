@@ -1,1 +1,129 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300"><rect width="400" height="300" fill="#eef5ff"/><g fill="none" stroke="#0057b8" stroke-width="8" stroke-linecap="round"><path d="M130 170v-30a70 70 0 0 1 140 0v30"/><rect x="115" y="155" width="35" height="65" rx="12"/><rect x="250" y="155" width="35" height="65" rx="12"/></g><text x="200" y="272" text-anchor="middle" font-family="Arial" font-size="18" fill="#222">Полноразмерные наушники Echo Studio</text></svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#E8F6FF"/>
+      <stop offset="1" stop-color="#A9D9F5"/>
+    </linearGradient>
+    <linearGradient id="head" x2="1" y2="1">
+      <stop stop-color="#536F8A"/>
+      <stop offset="1" stop-color="#172D45"/>
+    </linearGradient>
+    <linearGradient id="cup" x2="1" y2="1">
+      <stop stop-color="#7895AE"/>
+      <stop offset="1" stop-color="#253B52"/>
+    </linearGradient>
+    <linearGradient id="pad" x2="1" y2="1">
+      <stop stop-color="#344F69"/>
+      <stop offset="1" stop-color="#14283C"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" rx="90" fill="url(#bg)"/>
+  <circle cx="410" cy="90" r="115" fill="#FFFFFF" opacity=".22"/>
+  <circle cx="75" cy="410" r="110" fill="#FFFFFF" opacity=".2"/>
+
+  <!-- Decorative circles -->
+  <circle cx="256" cy="245" r="175" fill="#FFFFFF" opacity=".15"/>
+  <ellipse cx="256" cy="427" rx="150" ry="25"
+           fill="#397A9C" opacity=".2" filter="url(#shadow)"/>
+
+  <!-- Headband -->
+  <path d="M115 275 V215
+           C115 94 174 55 256 55
+           C338 55 397 94 397 215
+           V275"
+        fill="none" stroke="#203A54" stroke-width="48"
+        stroke-linecap="round"/>
+
+  <path d="M130 218
+           C130 116 184 77 256 77
+           C328 77 382 116 382 218"
+        fill="none" stroke="#7895AE" stroke-width="13"
+        stroke-linecap="round"/>
+
+  <!-- Left hinge -->
+  <rect x="91" y="235" width="49" height="58" rx="17"
+        fill="#243D55"/>
+  <rect x="99" y="244" width="33" height="38" rx="12"
+        fill="#8BA8C0"/>
+
+  <!-- Right hinge -->
+  <rect x="372" y="235" width="49" height="58" rx="17"
+        fill="#243D55"/>
+  <rect x="380" y="244" width="33" height="38" rx="12"
+        fill="#8BA8C0"/>
+
+  <!-- Left earcup -->
+  <path d="M102 264
+           Q68 258 59 292
+           L52 371
+           Q49 409 82 421
+           L125 427
+           Q151 426 157 395
+           L161 302
+           Q160 272 132 265Z"
+        fill="url(#cup)" stroke="#FFFFFF" stroke-width="5"/>
+
+  <!-- Left ear cushion -->
+  <path d="M100 278
+           Q78 275 74 301
+           L67 369
+           Q64 398 91 405
+           L117 409
+           Q137 409 140 383
+           L146 307
+           Q147 284 125 280Z"
+        fill="url(#pad)"/>
+
+  <path d="M84 300 Q78 348 78 377"
+        stroke="#A8C6DD" stroke-width="6"
+        stroke-linecap="round" opacity=".5"/>
+
+  <!-- Right earcup -->
+  <path d="M410 264
+           Q444 258 453 292
+           L460 371
+           Q463 409 430 421
+           L387 427
+           Q361 426 355 395
+           L351 302
+           Q352 272 380 265Z"
+        fill="url(#cup)" stroke="#FFFFFF" stroke-width="5"/>
+
+  <!-- Right ear cushion -->
+  <path d="M412 278
+           Q434 275 438 301
+           L445 369
+           Q448 398 421 405
+           L395 409
+           Q375 409 372 383
+           L366 307
+           Q365 284 387 280Z"
+        fill="url(#pad)"/>
+
+  <path d="M428 300 Q434 348 434 377"
+        stroke="#A8C6DD" stroke-width="6"
+        stroke-linecap="round" opacity=".5"/>
+
+  <!-- Soft highlights -->
+  <path d="M125 289 Q115 279 102 292"
+        stroke="#B7D7EC" stroke-width="5"
+        stroke-linecap="round" fill="none"/>
+  <path d="M387 289 Q397 279 410 292"
+        stroke="#B7D7EC" stroke-width="5"
+        stroke-linecap="round" fill="none"/>
+
+  <!-- Small decorative sparkles -->
+  <path d="M78 117 L85 133 L101 140 L85 147 L78 163
+           L71 147 L55 140 L71 133Z"
+        fill="#FFFFFF"/>
+  <path d="M426 150 L432 163 L445 169 L432 175
+           L426 188 L420 175 L407 169 L420 163Z"
+        fill="#FFFFFF"/>
+  <circle cx="256" cy="452" r="6" fill="#FFFFFF" opacity=".8"/>
+</svg>
