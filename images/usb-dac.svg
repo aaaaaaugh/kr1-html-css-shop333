@@ -1,1 +1,112 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300"><rect width="400" height="300" fill="#eef5ff"/><g fill="none" stroke="#0057b8" stroke-width="8" stroke-linecap="round"><rect x="150" y="125" width="100" height="55" rx="10"/><path d="M80 153h70M250 153h70"/></g><text x="200" y="272" text-anchor="middle" font-family="Arial" font-size="18" fill="#222">USB-ЦАП Clear Link</text></svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#E8F6FF"/>
+      <stop offset="1" stop-color="#A9D9F5"/>
+    </linearGradient>
+    <linearGradient id="body" x2="1" y2="1">
+      <stop stop-color="#718DA6"/>
+      <stop offset=".5" stop-color="#344F68"/>
+      <stop offset="1" stop-color="#192F45"/>
+    </linearGradient>
+    <linearGradient id="metal" x2="1" y2="1">
+      <stop stop-color="#F7FCFF"/>
+      <stop offset="1" stop-color="#A9C6D9"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" rx="90" fill="url(#bg)"/>
+  <circle cx="410" cy="90" r="115" fill="#FFFFFF" opacity=".22"/>
+  <circle cx="75" cy="410" r="110" fill="#FFFFFF" opacity=".2"/>
+  <circle cx="256" cy="245" r="175" fill="#FFFFFF" opacity=".13"/>
+
+  <!-- Shadow -->
+  <ellipse cx="256" cy="391" rx="170" ry="25"
+           fill="#397A9C" opacity=".22" filter="url(#shadow)"/>
+
+  <!-- USB cable -->
+  <path d="M256 80 V150"
+        fill="none" stroke="#536F89" stroke-width="20"
+        stroke-linecap="round"/>
+  <path d="M256 80 V150"
+        fill="none" stroke="#A8C6DC" stroke-width="5"
+        stroke-linecap="round"/>
+
+  <!-- USB connector -->
+  <rect x="227" y="58" width="58" height="43" rx="8"
+        fill="url(#metal)" stroke="#FFFFFF" stroke-width="4"/>
+  <rect x="238" y="69" width="36" height="20" rx="3"
+        fill="#536F89"/>
+  <rect x="244" y="74" width="24" height="10" rx="2"
+        fill="#DCEBF5"/>
+
+  <!-- DAC body -->
+  <rect x="91" y="145" width="330" height="235" rx="38"
+        fill="url(#body)" stroke="#FFFFFF" stroke-width="7"/>
+
+  <!-- Top panel -->
+  <rect x="107" y="160" width="298" height="205" rx="27"
+        fill="#304B65"/>
+
+  <!-- Metallic edges -->
+  <path d="M125 173 H380"
+        stroke="#B7D0E2" stroke-width="4"
+        stroke-linecap="round" opacity=".45"/>
+
+  <!-- Display -->
+  <rect x="136" y="190" width="110" height="61" rx="10"
+        fill="#172D43" stroke="#829EB4" stroke-width="3"/>
+  <circle cx="153" cy="220" r="6" fill="#56C8F5"/>
+  <path d="M170 220 H228"
+        stroke="#6DD5FF" stroke-width="4"
+        stroke-linecap="round"/>
+  <path d="M170 231 H210"
+        stroke="#6DD5FF" stroke-width="3"
+        stroke-linecap="round" opacity=".45"/>
+
+  <!-- Volume knob -->
+  <circle cx="335" cy="220" r="34"
+          fill="#192F45" stroke="#9CB8CE" stroke-width="5"/>
+  <circle cx="335" cy="220" r="24"
+          fill="url(#metal)"/>
+  <circle cx="335" cy="220" r="15"
+          fill="#496780"/>
+  <path d="M335 200 V211"
+        stroke="#FFFFFF" stroke-width="4"
+        stroke-linecap="round"/>
+
+  <!-- Audio outputs -->
+  <circle cx="165" cy="307" r="25"
+          fill="#172D43" stroke="#A3BDD1" stroke-width="4"/>
+  <circle cx="165" cy="307" r="14" fill="#080F18"/>
+  <circle cx="165" cy="307" r="6" fill="#789AB4"/>
+
+  <circle cx="255" cy="307" r="25"
+          fill="#172D43" stroke="#A3BDD1" stroke-width="4"/>
+  <circle cx="255" cy="307" r="14" fill="#080F18"/>
+  <circle cx="255" cy="307" r="6" fill="#789AB4"/>
+
+  <!-- Small status indicators -->
+  <circle cx="331" cy="303" r="6" fill="#54D1FF"/>
+  <circle cx="353" cy="303" r="6" fill="#54D1FF" opacity=".45"/>
+  <circle cx="375" cy="303" r="6" fill="#54D1FF" opacity=".25"/>
+
+  <!-- Bottom details -->
+  <path d="M126 345 H386"
+        stroke="#A8C6DC" stroke-width="3"
+        stroke-linecap="round" opacity=".3"/>
+
+  <!-- Sparkles -->
+  <path d="M78 117 L85 133 L101 140 L85 147 L78 163
+           L71 147 L55 140 L71 133Z" fill="#FFFFFF"/>
+  <path d="M426 150 L432 163 L445 169 L432 175
+           L426 188 L420 175 L407 169 L420 163Z"
+        fill="#FFFFFF"/>
+  <circle cx="88" cy="305" r="5" fill="#FFFFFF" opacity=".8"/>
+  <circle cx="431" cy="365" r="6" fill="#FFFFFF" opacity=".8"/>
+</svg>
