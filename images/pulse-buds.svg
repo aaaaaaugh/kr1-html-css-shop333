@@ -1,1 +1,106 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300"><rect width="400" height="300" fill="#eef5ff"/><g fill="none" stroke="#0057b8" stroke-width="8" stroke-linecap="round"><circle cx="155" cy="115" r="28"/><path d="M155 143v80"/><circle cx="245" cy="115" r="28"/><path d="M245 143v80"/></g><text x="200" y="272" text-anchor="middle" font-family="Arial" font-size="18" fill="#222">Беспроводные наушники Pulse Buds</text></svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#E8F6FF"/>
+      <stop offset="1" stop-color="#A9D9F5"/>
+    </linearGradient>
+    <linearGradient id="case" x2="1" y2="1">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#C5E2F3"/>
+    </linearGradient>
+    <linearGradient id="ear" x2="1" y2="1">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#B9D7E9"/>
+    </linearGradient>
+    <linearGradient id="inner" x2="1" y2="1">
+      <stop stop-color="#587A96"/>
+      <stop offset="1" stop-color="#243F59"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" rx="90" fill="url(#bg)"/>
+  <circle cx="410" cy="90" r="115" fill="#FFFFFF" opacity=".22"/>
+  <circle cx="75" cy="410" r="110" fill="#FFFFFF" opacity=".2"/>
+  <circle cx="256" cy="240" r="175" fill="#FFFFFF" opacity=".13"/>
+
+  <!-- Shadow -->
+  <ellipse cx="256" cy="420" rx="160" ry="25"
+           fill="#397A9C" opacity=".22" filter="url(#shadow)"/>
+
+  <!-- Charging case body -->
+  <rect x="105" y="263" width="302" height="153" rx="55"
+        fill="url(#case)" stroke="#FFFFFF" stroke-width="6"/>
+
+  <!-- Case lid -->
+  <path d="M108 310 Q108 265 153 265 H359 Q404 265 404 310
+           L404 325 H108Z"
+        fill="#D9EDF9" stroke="#A8CCE2" stroke-width="4"/>
+
+  <!-- Case front -->
+  <path d="M111 320 H401 V360 Q401 408 355 408 H157
+           Q111 408 111 360Z"
+        fill="url(#case)"/>
+
+  <!-- Case highlight -->
+  <path d="M144 345 Q256 357 368 345"
+        fill="none" stroke="#FFFFFF" stroke-width="5"
+        stroke-linecap="round" opacity=".8"/>
+
+  <!-- LED -->
+  <circle cx="256" cy="382" r="7" fill="#36B9ED"/>
+  <circle cx="256" cy="382" r="13" fill="#36B9ED" opacity=".12"/>
+
+  <!-- Left earbud -->
+  <g transform="rotate(-16 177 190)">
+    <path d="M145 145 Q126 116 147 91
+             Q171 65 201 85 Q224 103 213 133
+             Q207 149 190 156 L190 231
+             Q190 247 174 247 Q159 247 159 231
+             L159 154Z"
+          fill="url(#ear)" stroke="#FFFFFF" stroke-width="5"/>
+    <path d="M146 117 Q148 92 174 88 Q198 87 205 111
+             Q208 130 190 140 Q166 149 151 133Z"
+          fill="#E9F7FF"/>
+    <ellipse cx="174" cy="119" rx="12" ry="17"
+             fill="url(#inner)"/>
+    <path d="M166 157 L166 222"
+          stroke="#FFFFFF" stroke-width="5"
+          stroke-linecap="round" opacity=".7"/>
+    <rect x="162" y="226" width="25" height="12" rx="6"
+          fill="#9FC5DE"/>
+  </g>
+
+  <!-- Right earbud -->
+  <g transform="rotate(16 335 190)">
+    <path d="M307 145 Q286 116 307 91
+             Q331 65 361 85 Q384 103 373 133
+             Q367 149 350 156 L350 231
+             Q350 247 334 247 Q319 247 319 231
+             L319 154Z"
+          fill="url(#ear)" stroke="#FFFFFF" stroke-width="5"/>
+    <path d="M306 117 Q308 92 334 88 Q358 87 365 111
+             Q368 130 350 140 Q326 149 311 133Z"
+          fill="#E9F7FF"/>
+    <ellipse cx="334" cy="119" rx="12" ry="17"
+             fill="url(#inner)"/>
+    <path d="M326 157 L326 222"
+          stroke="#FFFFFF" stroke-width="5"
+          stroke-linecap="round" opacity=".7"/>
+    <rect x="322" y="226" width="25" height="12" rx="6"
+          fill="#9FC5DE"/>
+  </g>
+
+  <!-- Small decorative details -->
+  <path d="M78 117 L85 133 L101 140 L85 147 L78 163
+           L71 147 L55 140 L71 133Z" fill="#FFFFFF"/>
+  <path d="M426 150 L432 163 L445 169 L432 175
+           L426 188 L420 175 L407 169 L420 163Z"
+        fill="#FFFFFF"/>
+  <circle cx="88" cy="305" r="5" fill="#FFFFFF" opacity=".8"/>
+  <circle cx="431" cy="365" r="6" fill="#FFFFFF" opacity=".8"/>
+</svg>
