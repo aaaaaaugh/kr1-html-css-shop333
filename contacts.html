@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Контакты — shopproject</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="site-header"><div class="container site-header__inner">
+<a class="site-header__logo" href="index.html">shopproject</a>
+<nav class="site-nav" aria-label="Основная навигация"><ul class="site-nav__list"><li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li><li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li><li class="site-nav__item"><a class="site-nav__link" href="index.html#popular">Популярные товары</a></li><li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="contacts.html">Контакты</a></li><li class="site-nav__item"><button class="site-nav__link site-nav__link--button" type="button" data-order="">Заявка</button></li></ul></nav></div></header>
+<main class="container main"><nav class="breadcrumbs" aria-label="Хлебные крошки"><ol class="breadcrumbs__list"><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Главная</a></li><li class="breadcrumbs__item breadcrumbs__item--current">Контакты</li></ol></nav>
+<h1 class="page-title">Контакты</h1>
+<ul class="contact-list"><li>Телефон: +7 (900) 000-00-00</li><li>E-mail: info@example.ru</li><li>Адрес: г. Москва, ул. Примерная, 1</li><li>Время работы: ежедневно с 9:00 до 20:00</li></ul>
+<button class="button" type="button" data-order="">Оставить заявку</button>
+</main>
+<footer class="site-footer" id="contacts"><div class="container site-footer__inner">
+<p>© shopproject, 2026</p><p>Телефон: +7 (900) 000-00-00 · info@example.ru</p></div></footer>
+<button class="to-top" type="button" id="to-top" aria-label="Наверх" hidden>↑</button>
+<dialog class="order-dialog" id="order-dialog" aria-labelledby="order-title">
+<div class="order-dialog__header"><h2 class="order-dialog__title" id="order-title">Заявка на товар</h2>
+<button class="order-dialog__close" type="button" data-close aria-label="Закрыть">Закрыть</button></div>
+<form class="order-form" id="order-form" novalidate>
+<input type="hidden" name="selected-product" id="selected-product">
+<div class="order-form__field"><label class="order-form__label" for="order-name">Имя</label>
+<input class="order-form__input" id="order-name" name="name" type="text" required minlength="2" autocomplete="name" placeholder="Иван Петров">
+<span class="order-form__error" data-error-for="order-name"></span></div>
+<div class="order-form__row">
+<div class="order-form__field"><label class="order-form__label" for="order-email">E-mail</label>
+<input class="order-form__input" id="order-email" name="email" type="email" required autocomplete="email" placeholder="name@example.ru">
+<span class="order-form__error" data-error-for="order-email"></span></div>
+<div class="order-form__field"><label class="order-form__label" for="order-phone">Телефон</label>
+<input class="order-form__input" id="order-phone" name="phone" type="tel" required pattern="\+7 \(\d{3}\) \d{3}-\d{2}-\d{2}" placeholder="+7 (900) 000-00-00" autocomplete="tel">
+<span class="order-form__error" data-error-for="order-phone"></span></div></div>
+<div class="order-form__row">
+<div class="order-form__field"><label class="order-form__label" for="order-date">Желаемая дата</label>
+<input class="order-form__input" id="order-date" name="date" type="date" required>
+<span class="order-form__error" data-error-for="order-date"></span></div>
+<div class="order-form__field"><label class="order-form__label" for="order-product">Товар</label>
+<select class="order-form__input" id="order-product" name="product" required><option value="">Выберите товар</option>
+<option>Полноразмерные наушники Echo Studio</option><option>Беспроводные наушники Pulse Buds</option><option>Наушники с шумоподавлением Silent Max</option><option>Портативная колонка Pocket Beat</option><option>Домашняя колонка Room One</option><option>Саундбар Wave Bar</option><option>Подставка для наушников</option><option>USB-ЦАП Clear Link</option><option>Набор для ухода за техникой</option></select>
+<span class="order-form__error" data-error-for="order-product"></span></div></div>
+<div class="order-form__field"><label class="order-form__label" for="order-comment">Комментарий</label>
+<textarea class="order-form__input order-form__input--textarea" id="order-comment" name="comment" rows="3" maxlength="300" placeholder="Пожелания к заказу"></textarea>
+<span class="order-form__counter" id="comment-counter">0 / 300</span></div>
+<div class="order-form__field"><label class="order-form__check"><input type="checkbox" name="agree" id="order-agree" required> Согласен на обработку персональных данных</label>
+<span class="order-form__error" data-error-for="order-agree"></span></div>
+<button class="button order-form__submit" type="submit">Отправить заявку</button>
+<p class="order-form__success" id="order-success" role="status" hidden>Форма успешно отправлена!</p>
+</form></dialog>
+<script src="js/main.js"></script></body></html>
