@@ -1,1 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300"><rect width="400" height="300" fill="#eef5ff"/><g fill="none" stroke="#0057b8" stroke-width="8" stroke-linecap="round"><path d="M200 80v150M145 230h110M160 80h80"/></g><text x="200" y="272" text-anchor="middle" font-family="Arial" font-size="18" fill="#222">Подставка для наушников</text></svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#E8F6FF"/>
+      <stop offset="1" stop-color="#A9D9F5"/>
+    </linearGradient>
+    <linearGradient id="stand" x2="1" y2="1">
+      <stop stop-color="#7795AF"/>
+      <stop offset="1" stop-color="#253D55"/>
+    </linearGradient>
+    <linearGradient id="ear" x2="1" y2="1">
+      <stop stop-color="#617F9B"/>
+      <stop offset="1" stop-color="#1A3047"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" rx="90" fill="url(#bg)"/>
+  <circle cx="410" cy="90" r="115" fill="#FFFFFF" opacity=".22"/>
+  <circle cx="75" cy="410" r="110" fill="#FFFFFF" opacity=".2"/>
+  <circle cx="256" cy="245" r="175" fill="#FFFFFF" opacity=".13"/>
+
+  <!-- Shadow -->
+  <ellipse cx="256" cy="433" rx="145" ry="22"
+           fill="#397A9C" opacity=".22" filter="url(#shadow)"/>
+
+  <!-- Headphones headband -->
+  <path d="M151 230 V180 C151 93 198 65 256 65
+           C314 65 361 93 361 180 V230"
+        fill="none" stroke="#1D354D" stroke-width="42"
+        stroke-linecap="round"/>
+
+  <path d="M164 177 C164 111 207 83 256 83
+           C305 83 348 111 348 177"
+        fill="none" stroke="#91B0C7" stroke-width="10"
+        stroke-linecap="round"/>
+
+  <!-- Left earcup -->
+  <rect x="133" y="188" width="74" height="133" rx="31"
+        fill="url(#ear)" stroke="#FFFFFF" stroke-width="5"/>
+  <rect x="144" y="202" width="52" height="104" rx="23"
+        fill="#172D43"/>
+  <path d="M157 220 Q150 258 157 285"
+        stroke="#A8C6DC" stroke-width="5"
+        stroke-linecap="round" fill="none" opacity=".5"/>
+
+  <!-- Right earcup -->
+  <rect x="305" y="188" width="74" height="133" rx="31"
+        fill="url(#ear)" stroke="#FFFFFF" stroke-width="5"/>
+  <rect x="316" y="202" width="52" height="104" rx="23"
+        fill="#172D43"/>
+  <path d="M355 220 Q362 258 355 285"
+        stroke="#A8C6DC" stroke-width="5"
+        stroke-linecap="round" fill="none" opacity=".5"/>
+
+  <!-- Stand top support -->
+  <path d="M218 185 Q256 164 294 185
+           L280 216 Q256 204 232 216Z"
+        fill="url(#stand)"/>
+  <path d="M228 189 Q256 178 284 189"
+        fill="none" stroke="#B8D5E8" stroke-width="5"
+        stroke-linecap="round"/>
+
+  <!-- Stand vertical pole -->
+  <path d="M246 207 H266 L278 384 H234Z"
+        fill="url(#stand)"/>
+  <path d="M253 220 L261 367"
+        stroke="#B7D1E4" stroke-width="5"
+        stroke-linecap="round" opacity=".5"/>
+
+  <!-- Stand base -->
+  <path d="M177 389 Q177 369 198 369
+           H314 Q335 369 335 389
+           L354 410 Q363 426 340 431
+           H172 Q149 426 158 410Z"
+        fill="url(#stand)" stroke="#FFFFFF" stroke-width="5"/>
+  <path d="M187 397 Q256 407 325 397"
+        fill="none" stroke="#A9C9DF" stroke-width="5"
+        stroke-linecap="round" opacity=".6"/>
+
+  <!-- Base highlight -->
+  <ellipse cx="256" cy="412" rx="63" ry="7"
+           fill="#B7D9EF" opacity=".35"/>
+
+  <!-- Sparkles -->
+  <path d="M78 117 L85 133 L101 140 L85 147 L78 163
+           L71 147 L55 140 L71 133Z" fill="#FFFFFF"/>
+  <path d="M426 150 L432 163 L445 169 L432 175
+           L426 188 L420 175 L407 169 L420 163Z"
+        fill="#FFFFFF"/>
+  <circle cx="88" cy="305" r="5" fill="#FFFFFF" opacity=".8"/>
+  <circle cx="431" cy="365" r="6" fill="#FFFFFF" opacity=".8"/>
+</svg>
