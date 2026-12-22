@@ -1,1 +1,109 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300"><rect width="400" height="300" fill="#eef5ff"/><g fill="none" stroke="#0057b8" stroke-width="8" stroke-linecap="round"><path d="M130 170v-30a70 70 0 0 1 140 0v30"/><rect x="115" y="155" width="35" height="65" rx="12"/><rect x="250" y="155" width="35" height="65" rx="12"/></g><text x="200" y="272" text-anchor="middle" font-family="Arial" font-size="18" fill="#222">Наушники с шумоподавлением Silent Max</text></svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#E8F6FF"/>
+      <stop offset="1" stop-color="#A9D9F5"/>
+    </linearGradient>
+    <linearGradient id="headphones" x2="1" y2="1">
+      <stop stop-color="#6989A5"/>
+      <stop offset="1" stop-color="#1C344C"/>
+    </linearGradient>
+    <linearGradient id="cups" x2="1" y2="1">
+      <stop stop-color="#526F89"/>
+      <stop offset="1" stop-color="#172D43"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" rx="90" fill="url(#bg)"/>
+  <circle cx="410" cy="90" r="115" fill="#FFFFFF" opacity=".22"/>
+  <circle cx="75" cy="410" r="110" fill="#FFFFFF" opacity=".2"/>
+  <circle cx="256" cy="245" r="175" fill="#FFFFFF" opacity=".13"/>
+
+  <!-- Shadow -->
+  <ellipse cx="256" cy="430" rx="150" ry="25"
+           fill="#397A9C" opacity=".22" filter="url(#shadow)"/>
+
+  <!-- Headband -->
+  <path d="M112 275 V216 C112 102 172 65 256 65
+           C340 65 400 102 400 216 V275"
+        fill="none" stroke="#1D354D" stroke-width="57"
+        stroke-linecap="round"/>
+
+  <path d="M124 213 C124 121 179 82 256 82
+           C333 82 388 121 388 213"
+        fill="none" stroke="#8DAFC7" stroke-width="13"
+        stroke-linecap="round"/>
+
+  <!-- Headband padding -->
+  <path d="M164 105 Q256 50 348 105"
+        fill="none" stroke="#526F89" stroke-width="22"
+        stroke-linecap="round"/>
+
+  <!-- Left hinge -->
+  <rect x="91" y="235" width="53" height="65" rx="20"
+        fill="#203B55"/>
+  <rect x="100" y="245" width="35" height="43" rx="13"
+        fill="#A2C4DB"/>
+
+  <!-- Right hinge -->
+  <rect x="368" y="235" width="53" height="65" rx="20"
+        fill="#203B55"/>
+  <rect x="377" y="245" width="35" height="43" rx="13"
+        fill="#A2C4DB"/>
+
+  <!-- Left earcup -->
+  <rect x="69" y="264" width="105" height="155" rx="43"
+        fill="url(#headphones)" stroke="#FFFFFF" stroke-width="6"/>
+  <rect x="83" y="278" width="77" height="127" rx="32"
+        fill="#192F45"/>
+  <rect x="91" y="287" width="61" height="109" rx="27"
+        fill="url(#cups)"/>
+  <path d="M104 305 Q95 340 103 374"
+        fill="none" stroke="#B7D7EC" stroke-width="6"
+        stroke-linecap="round" opacity=".55"/>
+
+  <!-- Right earcup -->
+  <rect x="338" y="264" width="105" height="155" rx="43"
+        fill="url(#headphones)" stroke="#FFFFFF" stroke-width="6"/>
+  <rect x="352" y="278" width="77" height="127" rx="32"
+        fill="#192F45"/>
+  <rect x="360" y="287" width="61" height="109" rx="27"
+        fill="url(#cups)"/>
+  <path d="M408 305 Q417 340 409 374"
+        fill="none" stroke="#B7D7EC" stroke-width="6"
+        stroke-linecap="round" opacity=".55"/>
+
+  <!-- ANC sound cancellation symbol -->
+  <g fill="none" stroke="#FFFFFF" stroke-linecap="round">
+    <path d="M184 251 Q166 225 184 199"
+          stroke-width="7" opacity=".8"/>
+    <path d="M328 251 Q346 225 328 199"
+          stroke-width="7" opacity=".8"/>
+    <path d="M163 240 Q137 225 163 210"
+          stroke-width="5" opacity=".55"/>
+    <path d="M349 240 Q375 225 349 210"
+          stroke-width="5" opacity=".55"/>
+  </g>
+
+  <!-- Noise cancellation waves -->
+  <g fill="none" stroke="#4F9BC8" stroke-width="5"
+     stroke-linecap="round" opacity=".8">
+    <path d="M198 290 Q220 275 240 290"/>
+    <path d="M272 290 Q292 275 314 290"/>
+    <path d="M214 310 Q256 335 298 310"/>
+  </g>
+
+  <!-- Sparkles -->
+  <path d="M78 117 L85 133 L101 140 L85 147 L78 163
+           L71 147 L55 140 L71 133Z" fill="#FFFFFF"/>
+  <path d="M426 150 L432 163 L445 169 L432 175
+           L426 188 L420 175 L407 169 L420 163Z"
+        fill="#FFFFFF"/>
+  <circle cx="88" cy="305" r="5" fill="#FFFFFF" opacity=".8"/>
+  <circle cx="431" cy="365" r="6" fill="#FFFFFF" opacity=".8"/>
+</svg>
